@@ -13,3 +13,12 @@ npm i -D typescript tsx @types/express @types/node
     "build": "tsc",
     "start": "node dist/server.js"
 ```
+
+## Añadimos dependencias
+npm i pg
+npm i -D --safe-dev @types/pg
+npm i -D @types/pg
+
+## Algo
+npm i argon2
+npm i zod
